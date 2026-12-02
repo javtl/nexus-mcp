@@ -82,7 +82,7 @@ Alexa+ add-on           ⚪  (see "Alexa+ integration status")
 
 ### Alexa+ integration status
 
-The gateway is verified end to end with an authenticated MCP client over a public HTTPS tunnel. Connecting a deployed Alexa+ add-on requires the Alexa AI CLI, whose setup involves Node 24+, AWS profiles and a private package registry. See [`docs/RISKS-AND-FRICTION.md`](docs/RISKS-AND-FRICTION.md) for what was attempted and learned.
+The gateway is verified end to end with an authenticated MCP client over a public HTTPS tunnel. Connecting a deployed Alexa+ add-on requires the Alexa AI CLI, whose setup involves Node 24+, AWS profiles and a private package registry. 
 
 ## How a request flows
 
@@ -211,19 +211,6 @@ tests/
 scripts/               demo client and remote checks
 docs/                  project documentation
 ```
-
-## Documentation
-
-| Document | Purpose |
-|---|---|
-| [`docs/PROJECT.md`](docs/PROJECT.md) | What we are building and why |
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | How the system is structured |
-| [`docs/DECISIONS.md`](docs/DECISIONS.md) | Technical decisions and their reasons |
-| [`docs/ROADMAP.md`](docs/ROADMAP.md) | Build order and milestones |
-| [`docs/TICKETS.md`](docs/TICKETS.md) | Task-level work and Definition of Done |
-| [`docs/LEARNING_LOG.md`](docs/LEARNING_LOG.md) | What was learned along the way |
-| [`docs/RISKS-AND-FRICTION.md`](docs/RISKS-AND-FRICTION.md) | Risks and tooling friction |
-| [`AI_INSTRUCTIONS.md`](AI_INSTRUCTIONS.md) | How AI assistants work on this project |
 
 ## Development workflow
 
